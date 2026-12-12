@@ -13,6 +13,8 @@ Vue.js, and Typescript.
 
 See [https://www.glyph.de](https://www.glyph.de).
 
+Also [https://nagualmind.com](https://www.nagualmind.com).
+
 For my software CV, see:
 
 [CV Download - Deutsch](https://www.glyph.de/cvs/Muxfeldt-Profil-DE.pdf)
